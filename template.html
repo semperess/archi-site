@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ARCHI — Architectural community in Lviv</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+   <header class="header">
+    <nav>
+      <a class="logo" href="#home">ARCHI</a>
+      <input type="checkbox" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+      <label class="burger" for="nav-toggle" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      <ul class="menu" id="nav-menu">
+        <li><a href="#mission">Mission</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#support">Support</a></li>
+        <li><a href="#contact">Contact us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hello" id="home">
+      <div class="hello__inner">
+        <div class="house__photo">
+          <img src="img/house.png" alt="Modern architecture building">
+        </div>
+        <div class="hello__slogan">
+          <h1>Architecture as<br>an Archive</h1>
+          <p class="hello__quote">We shape our buildings; thereafter they shape us.</p>
+          <a class="btn_big" href="#join">Join the Community</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="mission" id="mission">
+      <div class="container mission__inner">
+        <div class="mission__left">
+          <div class="mission__keys">
+            <img src="img/mission-keys.png" alt="Mission keys">
+          </div>
+          <div class="mission__box">
+            <p>The act of critically revisiting the past. Learning from, uncovering, and documenting lesser-known spatial and communal practices is just as essential as the rise of a vastly reimagined architectural future. These quieter forms of knowledge—how spaces have been used, adapted, and inhabited—can reveal enduring insights that shape more grounded, culturally resonant futures.</p>
+          </div>
+        </div>
+        <div class="mission__col">
+          <img src="img/sculpture.png" alt="Abstract metal sculpture">
+        </div>
+      </div>
+    </section>
+
+    <section class="events" id="events">
+      <div class="container">
+        <h2 class="events__title">Events we hold:</h2>
+        <div class="events__carousel">
+          <div class="cards">
+            <article class="card">
+              <h3 class="card__title">Thematic lectures</h3>
+              <div class="card__rectangle"></div>
+              <ul class="card__list">
+                <li>Next theme is decided via voting</li>
+                <li>Organized bi-weekly</li>
+              </ul>
+              <a class="btn btn--card" href="#join">Sign me up!</a>
+            </article>
+
+            <article class="card">
+              <h3 class="card__title">Architectural tours</h3>
+              <div class="card__rectangle"></div>
+              <ul class="card__list">
+                <li>Every first sunday of the month</li>
+                <li>Groups of 20 people</li>
+              </ul>
+              <a class="btn btn--card" href="#join">Sign me up!</a>
+            </article>
+
+            <article class="card card--align-btn">
+              <h3 class="card__title">Weekly<br>meetups</h3>
+              <div class="card__rectangle"></div>
+              <ul class="card__list">
+                <li>Coworking</li>
+                <li>Networking</li>
+                <li>Tea party</li>
+              </ul>
+              <a class="btn btn" href="#join">Sign me up!</a>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <video class="events__video" autoplay muted loop playsinline>
+        <source src="video/bw-building.mp4" type="video/mp4">
+      </video>
+    </section>
+
+    <section class="join" id="join">
+      <div class="container join__inner">
+        <div class="join__form">
+          <h2 class="join__title">Join the Community</h2>
+          <form class="form" action="https://formspree.io/f/xyewvlyo" method="post">
+            <div class="form__group">
+              <div class="form__legend">Registration</div>
+              <label class="form__label" for="join-name">Full name</label>
+              <input class="form__field" type="text" id="join-name" name="name" placeholder="Your full name" required>
+              <label class="form__label" for="join-email">Email</label>
+              <input class="form__field" type="email" id="join-email" name="email" placeholder="you@example.org" required>
+
+              <label class="form__label" for="join-phone">Phone</label>
+              <input class="form__field" type="tel" id="join-phone" name="phone" placeholder="+380 (32) 000-00-00" required>
+
+              <label class="form__label" for="join-contact">Method</label>
+              <div class="form__radios">
+                <label class="form__radio-label">
+                  <input type="radio" name="contact" value="phone" checked>
+                  Phone call
+                </label>
+                <label class="form__radio-label">
+                  <input type="radio" name="contact" value="message">
+                  Message
+                </label>
+              </div>
+
+              <label class="form__label" for="join-interest">Interest</label>
+              <select class="form__field" id="join-interest" name="interest" required>
+                <option value="" selected disabled>Select interest</option>
+                <option value="tours">Architectural tours</option>
+                <option value="lectures">Thematic lectures</option>
+                <option value="meetups">Weekly meetups</option>
+              </select>
+
+              <label class="form__label" for="join-message">Message</label>
+              <textarea class="form__field" id="join-message" name="message" rows="4" placeholder="Tell us about yourself"></textarea>
+            </div>
+            <label class="form__consent">
+                <input type="checkbox" class="form__checkbox" required checked>
+                <span>Погоджуюсь на обробку персональних даних</span>
+            </label>
+            <button type="submit" class="form__submit">Sign me up!</button>
+          </form>
+        </div>
+        <div class="join__price">
+          <h2 class="join__price-title">Community meetups pricing</h2>
+          <table class="price-table">
+            <thead>
+              <tr>
+                <th scope="col">Plan</th>
+                <th scope="col">Plan</th>
+                <th scope="col">Contribution</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Weekly meetups</th>
+                <td></td>
+                <td>$5 / person</td>
+              </tr>
+              <tr>
+                <th scope="row">Thematic lectures</th>
+                <td></td>
+                <td>$7 / person</td>
+              </tr>
+              <tr>
+                <th scope="row">Architectural tours</th>
+                <td></td>
+                <td>$9 / person</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews" id="reviews">
+      <div class="container">
+        <h2 class="reviews__title">Kind words from our community:</h2>
+        <div class="reviews__cards">
+          <article class="review-card">
+            <div class="review-card__stars" aria-label="Rated 5 out of 5">★★★★★</div>
+            <p class="review-card__text">“The open-air lecture on forgotten industrial heritage felt like rediscovering the city — every brick had a story we never knew.”</p>
+            <div class="review-card__author">
+              <span class="review-card__name">— M. K., architecture student</span>
+              <span class="review-card__event">Previous event: Thematic lecture — Industrial heritage</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__stars" aria-label="Rated 5 out of 5">★★★★★</div>
+            <p class="review-card__text">“Our weekly meetup turned into the best coworking evening in Lviv. Tea, sketching, and way too many inside jokes.”</p>
+            <div class="review-card__author">
+              <span class="review-card__name">— D. H., graphic designer</span>
+              <span class="review-card__event">Previous event: Weekly meetups</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__stars" aria-label="Rated 5 out of 5">★★★★★</div>
+            <p class="review-card__text">“The architectural tour through the city centre was like walking through a book. Our guide brought the forgotten courtyards alive.”</p>
+            <div class="review-card__author">
+              <span class="review-card__name">— A. P., local historian</span>
+              <span class="review-card__event">Previous event: Architectural tours</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__stars" aria-label="Rated 5 out of 5">★★★★★</div>
+            <p class="review-card__text">“I've attended dozens of lectures, but ARCHI's deep dive into lesser-known communal spaces was the first one that genuinely moved me.”</p>
+            <div class="review-card__author">
+              <span class="review-card__name">— I. S., architect</span>
+              <span class="review-card__event">Previous event: Thematic lecture — Forgotten communal spaces</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="support" id="support">
+      <div class="container">
+        <h2 class="support__title">Support the community via</h2>
+        <div class="support__options">
+          <a class="support-card support-card--light" href="#join">One time donation</a>
+          <a class="support-card support-card--tan" href="#join">Monthly subscription</a>
+          <a class="support-card support-card--dark" href="#join">Yearly subscription</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#mission">Mission</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#support">Support</a></li>
+          <li><a href="#contact">Contact us</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a>hello@archi-lviv.org</a></li>
+          <li><a>+380 (32) 212-34-56</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Address</h4>
+        <ul>
+          <li>79000, Lviv, Ukraine</li>
+          <li>12 Rynok Square</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
