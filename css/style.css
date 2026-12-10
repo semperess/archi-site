@@ -471,18 +471,6 @@ p {
     row-gap: 18px;
 }
 
-.form__group .form__legend {
-    grid-column: 1 / -1;
-}
-
-.form__legend {
-    margin-top: -2rem;
-    font-size: 20px;
-    font-weight: 700;
-    margin-bottom: 16px;
-    padding: 0;
-}
-
 .form__label {
     display: block;
     margin-bottom: 6px;
@@ -612,7 +600,7 @@ p {
 
 .price-table th,
 .price-table td {
-    padding: 1rem 1.5rem;
+    padding: 1rem 0.75rem;
     text-align: center;
     border-bottom: 1px solid rgba(70, 32, 8, 0.25);
 }
@@ -781,6 +769,11 @@ p {
 }
 
 @media (max-width: 768px) {
+    .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
     .burger {
         display: inline-flex;
         flex-direction: column;
@@ -836,6 +829,43 @@ p {
     .nav-toggle:checked ~ .menu a {
         display: block;
         padding: 0.75rem 0;
+    }
+
+    .menu li:nth-child(1) {
+        display: none;
+    }
+
+    .form__group {
+        grid-template-columns: 1fr;
+    }
+
+    .form__radios {
+        grid-column: 1;
+    }
+
+    .footer__col li:has(> a[href="#mission"]) {
+        display: none;
+    }
+
+    .card,
+    .review-card,
+    .support-card,
+    .form,
+    .price-table {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .card,
+    .review-card,
+    .support-card {
+        align-self: center;
+    }
+
+    .cards,
+    .reviews__cards,
+    .support__options {
+        align-items: center;
     }
 }
 
