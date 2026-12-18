@@ -573,6 +573,9 @@ p {
 
 .join__price {
     flex: 1 1 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
 .join__price-title {
@@ -818,8 +821,10 @@ p {
         flex-direction: column;
         position: absolute;
         top: 100%;
-        left: 0;
-        right: 0;
+        left: 50%;
+        width: 100vw;
+        max-width: 100vw;
+        transform: translateX(-50%);
         background: var(--lightB);
         padding: 1.5rem;
         gap: 1.25rem;
@@ -1310,14 +1315,14 @@ p {
   to   { opacity: 1; transform: translateY(0); }
 }
 
-section { animation: fade-up .5s ease-out both; }
+section { animation: fade-up .9s ease-out both; }
 
 main > section:nth-of-type(1) { animation-delay: 0s; }
-main > section:nth-of-type(2) { animation-delay: .15s; }
-main > section:nth-of-type(3) { animation-delay: .3s; }
-main > section:nth-of-type(4) { animation-delay: .45s; }
-main > section:nth-of-type(5) { animation-delay: .6s; }
-main > section:nth-of-type(6) { animation-delay: .75s; }
+main > section:nth-of-type(2) { animation-delay: .30s; }
+main > section:nth-of-type(3) { animation-delay: .45s; }
+main > section:nth-of-type(4) { animation-delay: .60s; }
+main > section:nth-of-type(5) { animation-delay: .80s; }
+main > section:nth-of-type(6) { animation-delay: .95s; }
 
 @keyframes pulse {
   0%   { transform: scale(1); }
@@ -1330,6 +1335,8 @@ main > section:nth-of-type(6) { animation-delay: .75s; }
   50%      { transform: translateX(4px); }
 }
 .btn--accent { animation: pulse 2.4s ease-in-out infinite; }
+
+
 
 @keyframes spin { to { transform: rotate(360deg); } }
 .spinner { animation: spin 1s linear infinite; }

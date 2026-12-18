@@ -264,5 +264,15 @@
     </div>
   </footer>
 
+  <script>
+    const navToggle = document.getElementById('nav-toggle');
+
+    window.addEventListener('scroll', () => {
+      if (navToggle.checked) {
+        navToggle.checked = false;
+      }
+    }, { passive: true });
+  </script>
+
 </body>
 </html>
